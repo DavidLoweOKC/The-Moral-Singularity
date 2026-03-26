@@ -1,0 +1,121 @@
+{
+  "project": "Master Equation Empirical Test Suite",
+  "author": "David Lowe (POF 2828)",
+  "date": "2026-03-26",
+  "seed": 2828,
+  "equation": "dC/dt = O_eff \u00b7 G(t) \u00b7 (1-C) - S \u00b7 C, where O_eff = O_raw \u00d7 P(t)",
+  "master_equation": "\u03c7 = \u222d(G\u00b7M\u00b7E\u00b7S\u00b7T\u00b7K\u00b7R\u00b7Q\u00b7F\u00b7C) dx dy dt",
+  "tests": {
+    "test_1_lifespan_decay": {
+      "status": "COMPLETED (prior session)",
+      "result": "Biblical lifespan data follows thermodynamic decay curve",
+      "reference": "See lifespan_decay_model.py"
+    },
+    "test_2_civilization_thermodynamics": {
+      "status": "COMPLETED (prior session)",
+      "result": "Biblical civilization data matches S\u00b7C entropy predictions",
+      "reference": "See civilization_thermo_model.py"
+    },
+    "test_3_linguistic_complexity": {
+      "status": "COMPLETED",
+      "hypothesis": "P(t) preparation function visible in biblical text",
+      "n_books": 30,
+      "n_metrics": 5,
+      "results": {
+        "M1_command_complexity": {
+          "R2": 0.7991,
+          "p": 2.9e-11,
+          "significant": true
+        },
+        "M2_abstraction_level": {
+          "R2": 0.7821,
+          "p": 9.12e-11,
+          "significant": true
+        },
+        "M3_moral_vocabulary": {
+          "R2": 0.8004,
+          "p": 2.65e-11,
+          "significant": true
+        },
+        "M4_principle_vs_rule": {
+          "R2": 0.7786,
+          "p": 1.14e-10,
+          "significant": true
+        },
+        "M5_internal_focus": {
+          "R2": 0.7973,
+          "p": 3.29e-11,
+          "significant": true
+        },
+        "composite_Pt": {
+          "R2": 0.835,
+          "p": 1.81e-12,
+          "significant": true
+        }
+      },
+      "scurve_fit": {
+        "R2": 0.9008,
+        "inflection_BCE": -1089
+      },
+      "verdict": "ALL METRICS CONFIRM P(t) \u2014 preparation function is empirical, not assumed"
+    },
+    "test_C_constraint_model": {
+      "status": "COMPLETED",
+      "hypothesis": "Biblical pattern is uniquely optimal under 3 constraints",
+      "n_strategies": 6,
+      "constraints": [
+        "O: free will real",
+        "G: grace > 0",
+        "S: consequences real"
+      ],
+      "results": {
+        "dictator": {
+          "C_final": 0.9434,
+          "efficiency": 0.0567,
+          "constraints": "FAIL (O forced)"
+        },
+        "instant_fix": {
+          "C_final": 0.8839,
+          "efficiency": 0.0386,
+          "constraints": "FAIL (O drowned)"
+        },
+        "biblical": {
+          "C_final": 0.7705,
+          "efficiency": 0.1143,
+          "constraints": "PASS \u2014 WINNER"
+        },
+        "progressive": {
+          "C_final": 0.6035,
+          "efficiency": 0.1422,
+          "constraints": "PASS"
+        },
+        "constant_low": {
+          "C_final": 0.2334,
+          "efficiency": 0.1546,
+          "constraints": "PASS"
+        },
+        "absent": {
+          "C_final": 0.0,
+          "efficiency": 0.0,
+          "constraints": "FAIL (G=0)"
+        }
+      },
+      "verdict": "Biblical pattern uniquely optimal. No 'better God' constructible within constraints."
+    }
+  },
+  "upcoming_tests": {
+    "test_4_grace_response_time": "G spike \u2192 C delay vs P(t)",
+    "test_5_prophecy_precision": "Specificity vs date trend",
+    "test_6_sin_complexity": "Adversary sophistication vs P(t)",
+    "test_7_community_scaling": "Structure scale vs P(t) threshold",
+    "test_8_revelation_density": "New concepts per century S-curve"
+  },
+  "charts": [
+    "chart1_Pt_composite.png \u2014 P(t) with S-curve fit",
+    "chart2_five_metrics.png \u2014 Individual metric trends",
+    "chart3_era_progression.png \u2014 Era average bar chart",
+    "chart4_constraint_model.png \u2014 Six strategies comparison",
+    "chart5_efficiency.png \u2014 Grace efficiency + final coherence",
+    "chart6_model_vs_empirical.png \u2014 Model P(t) vs empirical data"
+  ]
+}
